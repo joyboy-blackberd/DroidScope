@@ -1,0 +1,4 @@
+# DroidScope case folders contain personal data — never commit them
+droidscope-*/
+DroidScope/
+*.muse-github-snapshot-sync.json
